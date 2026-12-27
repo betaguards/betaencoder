@@ -4,9 +4,9 @@
 
 > **Diller:** [English (README.md)](./README.md) | **Türkçe**
 
-**Doğrudan İndir (GitHub İndirme Sayacına İşler):** [BetaGuard Encoder v1.0.04 İndir (Windows ZIP)](https://github.com/betaguards/betaencoder/releases/download/v1.0.04/betaguard-encoder-v1.0.04-windows.zip) · [Tüm Sürümler](https://github.com/betaguards/betaencoder/releases) · [Değişiklik Günlüğü](./CHANGELOG.md)
+**Doğrudan İndir (GitHub İndirme Sayacına İşler):** [BetaGuard Encoder v1.0.05 İndir (Windows ZIP)](https://github.com/betaguards/betaencoder/releases/download/v1.0.05/betaguard-encoder-v1.0.05-windows.zip) · [Tüm Sürümler](https://github.com/betaguards/betaencoder/releases) · [Değişiklik Günlüğü](./CHANGELOG.md)
 
-**BetaGuard Encoder** (`v1.0.04`), PHP `8.1–8.6` uygulamalarını çok katmanlı BGF1 v2 kapsayıcısı, framework uyumlu karartma (obfuscation) ve isteğe bağlı lisans korumasıyla şifrelemek için paketlenmiş Windows masaüstü (Tauri v2) ve CLI şifreleyicisidir.
+**BetaGuard Encoder** (`v1.0.05`), PHP `8.1–8.6` uygulamalarını çok katmanlı BGF1 v2 kapsayıcısı, framework uyumlu karartma (obfuscation) ve isteğe bağlı lisans korumasıyla şifrelemek için paketlenmiş Windows masaüstü (Tauri v2) ve CLI şifreleyicisidir.
 
 ---
 
@@ -96,7 +96,7 @@ betaencoder/
 Şifrelenmiş PHP dosyalarının hedef sunucuda çalışabilmesi için **BetaGuard PHP Loader** kurulu olmalıdır (ionCube Loader mantığıyla çalışır). Yükleyici PHP **`8.1–8.6`**, **PHP-FPM**, **LiteSpeed / OpenLiteSpeed LSPHP**, **Apache FastCGI**, **Windows NTS** (ve `8.3 TS`) ile başlıca hosting panellerini (**zPanel** ([zepanel.com](https://zepanel.com)), Plesk, cPanel/EA4, CloudLinux, DirectAdmin, aaPanel, CyberPanel, FastPanel, CWP, HestiaCP, ISPConfig) destekler.
 
 - **Resmi Loader Deposu:** **[https://github.com/betaguards/betaloader](https://github.com/betaguards/betaloader)**
-- **Sürümler ve Checksumlar:** **[https://github.com/betaguards/betaloader/releases/tag/v1.0.04](https://github.com/betaguards/betaloader/releases/tag/v1.0.04)**
+- **Sürümler ve Checksumlar:** **[https://github.com/betaguards/betaloader/releases/tag/v1.0.05](https://github.com/betaguards/betaloader/releases/tag/v1.0.05)**
 
 ### Tek Satır Loader Kurulumu (Linux)
 
