@@ -4,9 +4,9 @@
 
 > **Languages:** **English** | [Türkçe (README-TR.md)](./README-TR.md)
 
-**Direct Download (counts in GitHub Downloads):** [Download BetaGuard Encoder v1.0.02 (Windows ZIP)](https://github.com/betaguards/betaencoder/releases/download/v1.0.02/betaguard-encoder-v1.0.02-windows.zip) · [All Releases](https://github.com/betaguards/betaencoder/releases)
+**Direct Download (counts in GitHub Downloads):** [Download BetaGuard Encoder v1.0.03 (Windows ZIP)](https://github.com/betaguards/betaencoder/releases/download/v1.0.03/betaguard-encoder-v1.0.03-windows.zip) · [All Releases](https://github.com/betaguards/betaencoder/releases)
 
-**BetaGuard Encoder** (`v1.0.02`) is a packaged Windows desktop (Tauri v2) and CLI encoder designed to protect PHP `8.1–8.6` applications with multi-layer BGF1 v2 containers, framework-safe obfuscation, and optional licensing enforcement.
+**BetaGuard Encoder** (`v1.0.03`) is a packaged Windows desktop (Tauri v2) and CLI encoder designed to protect PHP `8.1–8.6` applications with multi-layer BGF1 v2 containers, framework-safe obfuscation, and optional licensing enforcement.
 
 ---
 
@@ -94,7 +94,7 @@ betaencoder/
 Encoded PHP applications require **BetaGuard PHP Loader** to run on the target web server (just like ionCube Loader). The loader supports PHP **`8.1–8.6`**, **PHP-FPM**, **LiteSpeed / OpenLiteSpeed LSPHP**, **Apache FastCGI**, **Windows NTS** (plus `8.3 TS`), and major hosting panels (**zPanel** ([zepanel.com](https://zepanel.com)), Plesk, cPanel/EA4, CloudLinux, DirectAdmin, aaPanel, CyberPanel, FastPanel, CWP, HestiaCP, ISPConfig).
 
 - **Official Loader Repository:** **[https://github.com/betaguards/betaloader](https://github.com/betaguards/betaloader)**
-- **Releases & Checksums:** **[https://github.com/betaguards/betaloader/releases/tag/v1.0.02](https://github.com/betaguards/betaloader/releases/tag/v1.0.02)**
+- **Releases & Checksums:** **[https://github.com/betaguards/betaloader/releases/tag/v1.0.03](https://github.com/betaguards/betaloader/releases/tag/v1.0.03)**
 
 ### One-Line Loader Install (Linux)
 

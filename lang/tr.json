@@ -52,6 +52,7 @@
     "encode": "Projeyi Şifrele",
     "cancel": "İptal",
     "openFolder": "Klasör Aç",
+    "openOutput": "Çıktıyı Aç",
     "save": "Kaydet",
     "rescan": "Tara",
     "phpLabel": "PHP",
@@ -258,7 +259,7 @@
   "about": {
     "title": "BetaGuard Encoder Hakkında",
     "desc": "PHP 8.1–8.6+ projeleri için 7 katmanlı Seviye B Opcode ve Özel Rust VM tabanlı dahili kod koruma aracı.",
-    "version": "Sürüm: v1.0.01",
+    "version": "Sürüm: v1.0.03",
     "arch": "Mimari: Rust Çekirdek + İnce C11 Zend Köprüsü + Tauri v2",
     "dist": "Dağıtım: .exe yalnızca dahilidir · Canlıda yalnızca .so kullanılır"
   },
@@ -291,6 +292,10 @@
     "statusError": "Güncelleme kontrolü başarısız.",
     "checkBtn": "Yeniden Kontrol Et",
     "installBtn": "İndir ve Güncelle",
+    "cancelAutoBtn": "Otomatik Güncellemeyi Durdur",
+    "autoLabel": "Otomatik",
+    "autoDesc": "Yeni sürüm çıkınca otomatik güncelle (3 sn geri sayım)",
+    "autoCountdown": "Otomatik güncelleme başlıyor:",
     "releasesBtn": "GitHub Releases"
   },
   "ctx": {

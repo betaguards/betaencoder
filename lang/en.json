@@ -52,6 +52,7 @@
     "encode": "Encode Project",
     "cancel": "Cancel",
     "openFolder": "Open Folder",
+    "openOutput": "Open Output",
     "save": "Save",
     "rescan": "Scan",
     "phpLabel": "PHP",
@@ -258,7 +259,7 @@
   "about": {
     "title": "About BetaGuard Encoder",
     "desc": "Internal desktop code protection tool based on 7-layer Level B Opcode and Custom Rust VM for PHP 8.1–8.6+.",
-    "version": "Version: v1.0.01",
+    "version": "Version: v1.0.03",
     "arch": "Stack: Rust Core + Thin C11 Zend Bridge + Tauri v2",
     "dist": "Distribution: .exe is internal only · Only .so is deployed"
   },
@@ -291,6 +292,10 @@
     "statusError": "Update check failed.",
     "checkBtn": "Check Again",
     "installBtn": "Download & Update",
+    "cancelAutoBtn": "Stop Auto-Update",
+    "autoLabel": "Auto-Update",
+    "autoDesc": "Automatically update when a new version is released (3s countdown)",
+    "autoCountdown": "Auto-update starting in:",
     "releasesBtn": "GitHub Releases"
   },
   "ctx": {
