@@ -14,6 +14,18 @@
 
 ---
 
+## Screenshots
+
+| Dark Mode (Project & Code Preview) | Light Mode (Folder Tree & Context Menu) |
+| :---: | :---: |
+| ![BetaGuard Encoder Dark Mode](./screen/encoder-dark.png) | ![BetaGuard Encoder Light Mode](./screen/encoder-light.png) |
+
+| Protection Matrix | DPAPI Key Vault |
+| :---: | :---: |
+| ![BetaGuard Encoder Protection Matrix](./screen/encoder-matrix.png) | ![BetaGuard Encoder DPAPI Key Vault](./screen/encoder-vault.png) |
+
+---
+
 ## Key Features
 
 - **Desktop GUI & CLI:** Native Windows Tauri v2 desktop interface (`BetaGuardEncoder.exe`, embedded UI with light/dark theme) plus a standalone command-line encoder (`encoder/betaguard-encoder-cli.exe`).
@@ -31,6 +43,9 @@
 betaencoder/
 ├── README.md                          # English documentation (this file)
 ├── README-TR.md                       # Turkish documentation
+├── LICENSE                            # MIT License
+├── SHA256SUMS.txt                     # SHA-256 verification manifest
+├── screen/                            # UI screenshots
 ├── BetaGuardEncoder.exe               # Desktop encoder (src-tauri + UI embedded)
 ├── lang/                              # External language packs (merged over built-in dictionary)
 │   ├── tr.json
@@ -70,7 +85,7 @@ betaencoder/
 
 ## BetaGuard PHP Loader (Required on Target Servers)
 
-Encoded PHP applications require **BetaGuard PHP Loader** to run on the target web server (just like ionCube Loader). The loader supports PHP **`8.1–8.6`**, **PHP-FPM**, **LiteSpeed / OpenLiteSpeed LSPHP**, **Apache FastCGI**, **Windows NTS** (plus `8.3 TS`), and major hosting panels (Plesk, cPanel/EA4, CloudLinux, DirectAdmin, aaPanel, CyberPanel, FastPanel, CWP, HestiaCP, ISPConfig).
+Encoded PHP applications require **BetaGuard PHP Loader** to run on the target web server (just like ionCube Loader). The loader supports PHP **`8.1–8.6`**, **PHP-FPM**, **LiteSpeed / OpenLiteSpeed LSPHP**, **Apache FastCGI**, **Windows NTS** (plus `8.3 TS`), and major hosting panels (**zPanel** ([zepanel.com](https://zepanel.com)), Plesk, cPanel/EA4, CloudLinux, DirectAdmin, aaPanel, CyberPanel, FastPanel, CWP, HestiaCP, ISPConfig).
 
 - **Official Loader Repository:** **[https://github.com/betaguards/betaloader](https://github.com/betaguards/betaloader)**
 - **Releases & Checksums:** **[https://github.com/betaguards/betaloader/releases/tag/v1.0.01](https://github.com/betaguards/betaloader/releases/tag/v1.0.01)**
@@ -101,3 +116,7 @@ irm https://raw.githubusercontent.com/betaguards/betaloader/main/install.ps1 | i
 
 - **Buy a License:** **[https://betasoft.com.tr](https://betasoft.com.tr)**
 - **PHP Loaders & Installers:** **[https://github.com/betaguards/betaloader](https://github.com/betaguards/betaloader)**
+
+## License
+
+MIT License — see [LICENSE](./LICENSE) for details.

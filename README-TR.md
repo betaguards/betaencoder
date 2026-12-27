@@ -14,6 +14,18 @@
 
 ---
 
+## Ekran Görüntüleri
+
+| Gece Modu (Proje ve Kod Önizleme) | Gündüz Modu (Klasör Ağacı ve Sağ Tık Menü) |
+| :---: | :---: |
+| ![BetaGuard Encoder Gece Modu](./screen/encoder-dark.png) | ![BetaGuard Encoder Gündüz Modu](./screen/encoder-light.png) |
+
+| Koruma Matrisi | DPAPI Anahtar Kasası |
+| :---: | :---: |
+| ![BetaGuard Encoder Koruma Matrisi](./screen/encoder-matrix.png) | ![BetaGuard Encoder DPAPI Anahtar Kasası](./screen/encoder-vault.png) |
+
+---
+
 ## Öne Çıkan Özellikler
 
 - **Masaüstü Arayüz ve CLI:** Yerel Windows Tauri v2 masaüstü uygulaması (`BetaGuardEncoder.exe`, gece/gündüz temalı gömülü arayüz) ve bağımsız komut satırı aracı (`encoder/betaguard-encoder-cli.exe`).
@@ -31,6 +43,9 @@
 betaencoder/
 ├── README.md                          # İngilizce dokümantasyon
 ├── README-TR.md                       # Türkçe dokümantasyon (bu dosya)
+├── LICENSE                            # MIT Lisansı
+├── SHA256SUMS.txt                     # SHA-256 doğrulama listesi
+├── screen/                            # Arayüz ekran görüntüleri
 ├── BetaGuardEncoder.exe               # Masaüstü şifreleyici (src-tauri + UI içine gömülü)
 ├── lang/                              # Harici dil paketleri (gömülü sözlük üzerine birleşir)
 │   ├── tr.json
@@ -70,7 +85,7 @@ betaencoder/
 
 ## BetaGuard PHP Loader (Hedef Sunucu Gereksinimi)
 
-Şifrelenmiş PHP dosyalarının hedef sunucuda çalışabilmesi için **BetaGuard PHP Loader** kurulu olmalıdır (ionCube Loader mantığıyla çalışır). Yükleyici PHP **`8.1–8.6`**, **PHP-FPM**, **LiteSpeed / OpenLiteSpeed LSPHP**, **Apache FastCGI**, **Windows NTS** (ve `8.3 TS`) ile başlıca hosting panellerini (Plesk, cPanel/EA4, CloudLinux, DirectAdmin, aaPanel, CyberPanel, FastPanel, CWP, HestiaCP, ISPConfig) destekler.
+Şifrelenmiş PHP dosyalarının hedef sunucuda çalışabilmesi için **BetaGuard PHP Loader** kurulu olmalıdır (ionCube Loader mantığıyla çalışır). Yükleyici PHP **`8.1–8.6`**, **PHP-FPM**, **LiteSpeed / OpenLiteSpeed LSPHP**, **Apache FastCGI**, **Windows NTS** (ve `8.3 TS`) ile başlıca hosting panellerini (**zPanel** ([zepanel.com](https://zepanel.com)), Plesk, cPanel/EA4, CloudLinux, DirectAdmin, aaPanel, CyberPanel, FastPanel, CWP, HestiaCP, ISPConfig) destekler.
 
 - **Resmi Loader Deposu:** **[https://github.com/betaguards/betaloader](https://github.com/betaguards/betaloader)**
 - **Sürümler ve Checksumlar:** **[https://github.com/betaguards/betaloader/releases/tag/v1.0.01](https://github.com/betaguards/betaloader/releases/tag/v1.0.01)**
@@ -101,4 +116,8 @@ irm https://raw.githubusercontent.com/betaguards/betaloader/main/install.ps1 | i
 
 - **Lisans Satın Al:** **[https://betasoft.com.tr](https://betasoft.com.tr)**
 - **PHP Loader ve Kurulum Betikleri:** **[https://github.com/betaguards/betaloader](https://github.com/betaguards/betaloader)**
+
+## Lisans
+
+MIT Lisansı — ayrıntılar için [LICENSE](./LICENSE) dosyasına bakın.
 
