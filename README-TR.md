@@ -96,6 +96,7 @@ betaencoder/
 Şifrelenmiş PHP dosyalarının hedef sunucuda çalışabilmesi için **BetaGuard PHP Loader** kurulu olmalıdır (ionCube Loader mantığıyla çalışır). Yükleyici PHP **`8.1–8.6`**, **PHP-FPM**, **LiteSpeed / OpenLiteSpeed LSPHP**, **Apache FastCGI**, **Windows NTS** (ve `8.3 TS`) ile başlıca hosting panellerini (**zPanel** ([zepanel.com](https://zepanel.com)), Plesk, cPanel/EA4, CloudLinux, DirectAdmin, aaPanel, CyberPanel, FastPanel, CWP, HestiaCP, ISPConfig) destekler.
 
 - **Resmi Loader Deposu:** **[https://github.com/betaguards/betaloader](https://github.com/betaguards/betaloader)**
+- **Plesk Obsidian Eklentisi (`BetaLoader`):** **[https://github.com/betaguards/betaloaderplesk](https://github.com/betaguards/betaloaderplesk)**
 - **Sürümler ve Checksumlar:** **[https://github.com/betaguards/betaloader/releases/tag/v1.0.05](https://github.com/betaguards/betaloader/releases/tag/v1.0.05)**
 
 ### Tek Satır Loader Kurulumu (Linux)

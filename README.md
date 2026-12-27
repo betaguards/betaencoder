@@ -96,6 +96,7 @@ betaencoder/
 Encoded PHP applications require **BetaGuard PHP Loader** to run on the target web server (just like ionCube Loader). The loader supports PHP **`8.1–8.6`**, **PHP-FPM**, **LiteSpeed / OpenLiteSpeed LSPHP**, **Apache FastCGI**, **Windows NTS** (plus `8.3 TS`), and major hosting panels (**zPanel** ([zepanel.com](https://zepanel.com)), Plesk, cPanel/EA4, CloudLinux, DirectAdmin, aaPanel, CyberPanel, FastPanel, CWP, HestiaCP, ISPConfig).
 
 - **Official Loader Repository:** **[https://github.com/betaguards/betaloader](https://github.com/betaguards/betaloader)**
+- **Plesk Obsidian Extension (`BetaLoader`):** **[https://github.com/betaguards/betaloaderplesk](https://github.com/betaguards/betaloaderplesk)**
 - **Releases & Checksums:** **[https://github.com/betaguards/betaloader/releases/tag/v1.0.05](https://github.com/betaguards/betaloader/releases/tag/v1.0.05)**
 
 ### One-Line Loader Install (Linux)
