@@ -1,12 +1,12 @@
 # BetaGuard Encoder
 
-[![Sürüm](https://img.shields.io/github/v/release/betaguards/betaencoder?label=S%C3%BCr%C3%BCm&style=flat-square&color=2563eb)](https://github.com/betaguards/betaencoder/releases) [![İndirme](https://img.shields.io/github/downloads/betaguards/betaencoder/total?label=%C4%B0ndirme&style=flat-square&color=16a34a)](https://github.com/betaguards/betaencoder/releases) [![PHP](https://img.shields.io/badge/PHP-8.1--8.6-777bb4?style=flat-square&logo=php&logoColor=white)](https://github.com/betaguards/betaloader) [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078d4?style=flat-square&logo=windows&logoColor=white)](https://github.com/betaguards/betaencoder/releases) [![Yıldız](https://img.shields.io/github/stars/betaguards/betaencoder?label=Y%C4%B1ld%C4%B1z&style=flat-square&color=f59e0b)](https://github.com/betaguards/betaencoder/stargazers) [![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-yellow.svg?style=flat-square)](./LICENSE)
+[![Sürüm](https://flat.badgen.net/github/release/betaguards/betaencoder?label=S%C3%BCr%C3%BCm&color=blue)](https://github.com/betaguards/betaencoder/releases) [![İndirme](https://flat.badgen.net/github/assets-dl/betaguards/betaencoder?label=%C4%B0ndirme&color=green)](https://github.com/betaguards/betaencoder/releases) [![PHP](https://flat.badgen.net/badge/PHP/8.1-8.6/purple)](https://github.com/betaguards/betaloader) [![Platform](https://flat.badgen.net/badge/Platform/Windows%20x64%20%26%20Linux/cyan)](https://github.com/betaguards/betaencoder/releases) [![Yıldız](https://flat.badgen.net/github/stars/betaguards/betaencoder?label=Y%C4%B1ld%C4%B1z&color=orange)](https://github.com/betaguards/betaencoder/stargazers) [![Lisans: MIT](https://flat.badgen.net/badge/Lisans/MIT/yellow)](./LICENSE)
 
 > **Diller:** [English (README.md)](./README.md) | **Türkçe**
 
-**Doğrudan İndir (GitHub İndirme Sayacına İşler):** [BetaGuard Encoder v1.0.03 İndir (Windows ZIP)](https://github.com/betaguards/betaencoder/releases/download/v1.0.03/betaguard-encoder-v1.0.03-windows.zip) · [Tüm Sürümler](https://github.com/betaguards/betaencoder/releases)
+**Doğrudan İndir (GitHub İndirme Sayacına İşler):** [BetaGuard Encoder v1.0.04 İndir (Windows ZIP)](https://github.com/betaguards/betaencoder/releases/download/v1.0.04/betaguard-encoder-v1.0.04-windows.zip) · [Tüm Sürümler](https://github.com/betaguards/betaencoder/releases) · [Değişiklik Günlüğü](./CHANGELOG.md)
 
-**BetaGuard Encoder** (`v1.0.03`), PHP `8.1–8.6` uygulamalarını çok katmanlı BGF1 v2 kapsayıcısı, framework uyumlu karartma (obfuscation) ve isteğe bağlı lisans korumasıyla şifrelemek için paketlenmiş Windows masaüstü (Tauri v2) ve CLI şifreleyicisidir.
+**BetaGuard Encoder** (`v1.0.04`), PHP `8.1–8.6` uygulamalarını çok katmanlı BGF1 v2 kapsayıcısı, framework uyumlu karartma (obfuscation) ve isteğe bağlı lisans korumasıyla şifrelemek için paketlenmiş Windows masaüstü (Tauri v2) ve CLI şifreleyicisidir.
 
 ---
 
@@ -34,6 +34,8 @@
 
 - **Masaüstü Arayüz ve CLI:** Yerel Windows Tauri v2 masaüstü uygulaması (`BetaGuardEncoder.exe`, gece/gündüz temalı gömülü arayüz) ve bağımsız komut satırı aracı (`encoder/betaguard-encoder-cli.exe`).
 - **PHP `8.1–8.6` Uyumluluğu:** Öznitelikler (`#[...]`), `readonly` özellikler, `enum`, tipli sınıf sabitleri ve PHP 8.4 property hook yapılarıyla uyumludur.
+- **Node.js `16–26+` ve Vue/React Hibrit Desteği:** `.js`/`.cjs` backend dosyalarını (`--mode node`, `system/node/` içinde gömülü evrensel N-API v8 `.node` loader) şifreler; `.vue`, `.css`, `.html` ve `node_modules/` dosyalarını bozulmadan kopyalar.
+- **Uygulama İçi Kullanım Kılavuzu (`Yardım → Kullanım Kılavuzu...`, `Shift+F1`):** Aramalı ve kopyalanabilir CLI komutlu 10 bölümlü TR/EN rehber gömülüdür.
 - **8 Hazır Framework Profili:** `Laravel`, `Symfony`, `WordPress`, `CodeIgniter 4`, `Yii`, `Magento 2`, `PrestaShop` ve `Drupal`.
 - **7 Günlük Ücretsiz Deneme ve Dahili Lisanslama:** **Yardım → Lisans ve Aktivasyon (`PRD-492938`)** ekranından DPAPI korumalı 7 günlük deneme durumunuzu, Makine Kimliğinizi (HWID) ve aktivasyon formunu görüntüleyebilirsiniz; tam lisans için **[https://betasoft.com.tr](https://betasoft.com.tr)**.
 - **Dahili GitHub Otomatik Güncelleyici:** **Yardım → Güncellemeleri Denetle** ekranından [`betaguards/betaencoder`](https://github.com/betaguards/betaencoder/releases) sürümlerini kontrol edip SHA-256 doğrulamasıyla `output/` klasörünü koruyarak güncelleyebilirsiniz.
@@ -94,7 +96,7 @@ betaencoder/
 Şifrelenmiş PHP dosyalarının hedef sunucuda çalışabilmesi için **BetaGuard PHP Loader** kurulu olmalıdır (ionCube Loader mantığıyla çalışır). Yükleyici PHP **`8.1–8.6`**, **PHP-FPM**, **LiteSpeed / OpenLiteSpeed LSPHP**, **Apache FastCGI**, **Windows NTS** (ve `8.3 TS`) ile başlıca hosting panellerini (**zPanel** ([zepanel.com](https://zepanel.com)), Plesk, cPanel/EA4, CloudLinux, DirectAdmin, aaPanel, CyberPanel, FastPanel, CWP, HestiaCP, ISPConfig) destekler.
 
 - **Resmi Loader Deposu:** **[https://github.com/betaguards/betaloader](https://github.com/betaguards/betaloader)**
-- **Sürümler ve Checksumlar:** **[https://github.com/betaguards/betaloader/releases/tag/v1.0.03](https://github.com/betaguards/betaloader/releases/tag/v1.0.03)**
+- **Sürümler ve Checksumlar:** **[https://github.com/betaguards/betaloader/releases/tag/v1.0.04](https://github.com/betaguards/betaloader/releases/tag/v1.0.04)**
 
 ### Tek Satır Loader Kurulumu (Linux)
 
@@ -114,7 +116,15 @@ curl -fsSL https://raw.githubusercontent.com/betaguards/betaloader/main/install.
 irm https://raw.githubusercontent.com/betaguards/betaloader/main/install.ps1 | iex
 ```
 
-*(Yerel testler için uyumlu Windows loader DLL dosyaları ayrıca `system/` klasöründe yer almaktadır.)*
+*(Yerel testler için uyumlu Windows loader DLL dosyaları ayrıca `system/` klasöründe yer almaktadır. Loader kurulamayan paylaşımlı hosting ortamları için `--mode pure-php` loadersız mod da desteklenir.)*
+
+### Lisans Dosyası Konumu (`betaguard.lic`)
+
+- **Lisanssız şifrelemede gerekmez:** Lisans zorunluluğu açılmadan şifrelenen projeler `betaguard.lic` olmadan çalışır.
+- **`httpdocs/` ve `public_html/` içinde doğrudan çalışır:** `php.ini` ayarı **zorunlu değildir**; `betaguard.lic` proje köküne (`httpdocs/` veya `public_html/`) konduğunda loader çalışan dosyadan yukarı doğru **en fazla 4 üst klasörde** dosyayı otomatik bulur (`public/` kullanan frameworklerde `httpdocs/betaguard.lic` web kökü dışında kalır).
+- **İsteğe bağlı ek güvenlik:** İsterseniz `betaguard.lic` dosyasını web kökü dışına (ör. `/etc/betaguard/betaguard.lic`) koyup `php.ini` içinde `betaguard.license_path` (`PHP_INI_SYSTEM` — çalışma anında değiştirilemez) tanımlayabilirsiniz; klasik `public_html/` kökünde tutarken `.htaccess`/Nginx ile doğrudan erişimi kapatabilirsiniz. Dosya Ed25519 imzalıdır ve domain, IP, MAC, süre ile isteğe bağlı `key_share` kilidi taşır.
+
+> **Adım Adım Tam Rehber:** [DOMAIN-LICENSING-TR.md](./DOMAIN-LICENSING-TR.md) (Türkçe) veya [DOMAIN-LICENSING.md](./DOMAIN-LICENSING.md) (English).
 
 ---
 

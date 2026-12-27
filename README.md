@@ -1,12 +1,12 @@
 # BetaGuard Encoder
 
-[![Release](https://img.shields.io/github/v/release/betaguards/betaencoder?style=flat-square&color=2563eb)](https://github.com/betaguards/betaencoder/releases) [![Downloads](https://img.shields.io/github/downloads/betaguards/betaencoder/total?style=flat-square&color=16a34a)](https://github.com/betaguards/betaencoder/releases) [![PHP](https://img.shields.io/badge/PHP-8.1--8.6-777bb4?style=flat-square&logo=php&logoColor=white)](https://github.com/betaguards/betaloader) [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078d4?style=flat-square&logo=windows&logoColor=white)](https://github.com/betaguards/betaencoder/releases) [![Stars](https://img.shields.io/github/stars/betaguards/betaencoder?style=flat-square&color=f59e0b)](https://github.com/betaguards/betaencoder/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](./LICENSE)
+[![Release](https://flat.badgen.net/github/release/betaguards/betaencoder?color=blue)](https://github.com/betaguards/betaencoder/releases) [![Downloads](https://flat.badgen.net/github/assets-dl/betaguards/betaencoder?color=green)](https://github.com/betaguards/betaencoder/releases) [![PHP](https://flat.badgen.net/badge/PHP/8.1-8.6/purple)](https://github.com/betaguards/betaloader) [![Platform](https://flat.badgen.net/badge/Platform/Windows%20x64%20%26%20Linux/cyan)](https://github.com/betaguards/betaencoder/releases) [![Stars](https://flat.badgen.net/github/stars/betaguards/betaencoder?color=orange)](https://github.com/betaguards/betaencoder/stargazers) [![License: MIT](https://flat.badgen.net/badge/License/MIT/yellow)](./LICENSE)
 
 > **Languages:** **English** | [Türkçe (README-TR.md)](./README-TR.md)
 
-**Direct Download (counts in GitHub Downloads):** [Download BetaGuard Encoder v1.0.03 (Windows ZIP)](https://github.com/betaguards/betaencoder/releases/download/v1.0.03/betaguard-encoder-v1.0.03-windows.zip) · [All Releases](https://github.com/betaguards/betaencoder/releases)
+**Direct Download (counts in GitHub Downloads):** [Download BetaGuard Encoder v1.0.04 (Windows ZIP)](https://github.com/betaguards/betaencoder/releases/download/v1.0.04/betaguard-encoder-v1.0.04-windows.zip) · [All Releases](https://github.com/betaguards/betaencoder/releases) · [Changelog](./CHANGELOG.md)
 
-**BetaGuard Encoder** (`v1.0.03`) is a packaged Windows desktop (Tauri v2) and CLI encoder designed to protect PHP `8.1–8.6` applications with multi-layer BGF1 v2 containers, framework-safe obfuscation, and optional licensing enforcement.
+**BetaGuard Encoder** (`v1.0.04`) is a packaged Windows desktop (Tauri v2) and CLI encoder designed to protect PHP `8.1–8.6` applications with multi-layer BGF1 v2 containers, framework-safe obfuscation, and optional licensing enforcement.
 
 ---
 
@@ -34,6 +34,8 @@
 
 - **Desktop GUI & CLI:** Native Windows Tauri v2 desktop interface (`BetaGuardEncoder.exe`, embedded UI with light/dark theme) plus a standalone command-line encoder (`encoder/betaguard-encoder-cli.exe`).
 - **PHP `8.1–8.6` Compatibility:** Protects modern PHP syntax including attributes, readonly properties, enums, typed class constants, and PHP 8.4 property hooks.
+- **Node.js `16–26+` & Vue/React Hybrid Support:** Encrypts `.js`/`.cjs` backend modules (`--mode node`, universal N-API v8 `.node` loader bundled in `system/node/`) while copying `.vue`, `.css`, `.html`, and `node_modules/` intact.
+- **In-App User Guide (`Help → User Guide...`, `Shift+F1`):** Built-in searchable 10-section EN/TR guide with copyable CLI commands.
 - **Framework Presets (8 Built-in):** `Laravel`, `Symfony`, `WordPress`, `CodeIgniter 4`, `Yii`, `Magento 2`, `PrestaShop`, and `Drupal`.
 - **7-Day Free Trial & Built-in Licensing:** Open **Help → License & Activation (`PRD-492938`)** to view your DPAPI-protected 7-day trial status, Machine ID (HWID), and activation form; purchase a full license at **[https://betasoft.com.tr](https://betasoft.com.tr)**.
 - **Built-in GitHub Auto-Updater:** Open **Help → Check for Updates** to check [`betaguards/betaencoder`](https://github.com/betaguards/betaencoder/releases), verify SHA-256 checksums, and update cleanly while preserving `output/`.
@@ -94,7 +96,7 @@ betaencoder/
 Encoded PHP applications require **BetaGuard PHP Loader** to run on the target web server (just like ionCube Loader). The loader supports PHP **`8.1–8.6`**, **PHP-FPM**, **LiteSpeed / OpenLiteSpeed LSPHP**, **Apache FastCGI**, **Windows NTS** (plus `8.3 TS`), and major hosting panels (**zPanel** ([zepanel.com](https://zepanel.com)), Plesk, cPanel/EA4, CloudLinux, DirectAdmin, aaPanel, CyberPanel, FastPanel, CWP, HestiaCP, ISPConfig).
 
 - **Official Loader Repository:** **[https://github.com/betaguards/betaloader](https://github.com/betaguards/betaloader)**
-- **Releases & Checksums:** **[https://github.com/betaguards/betaloader/releases/tag/v1.0.03](https://github.com/betaguards/betaloader/releases/tag/v1.0.03)**
+- **Releases & Checksums:** **[https://github.com/betaguards/betaloader/releases/tag/v1.0.04](https://github.com/betaguards/betaloader/releases/tag/v1.0.04)**
 
 ### One-Line Loader Install (Linux)
 
@@ -114,7 +116,15 @@ curl -fsSL https://raw.githubusercontent.com/betaguards/betaloader/main/install.
 irm https://raw.githubusercontent.com/betaguards/betaloader/main/install.ps1 | iex
 ```
 
-*(Matching Windows loader DLLs are also bundled inside `system/` for local testing.)*
+*(Matching Windows loader DLLs are also bundled inside `system/` for local testing. For shared hosting where no PHP extension can be installed, loader-less `--mode pure-php` encoding is also supported.)*
+
+### License File Placement (`betaguard.lic`)
+
+- **Not needed for unlicensed builds:** Projects encoded without license enforcement run without any `betaguard.lic` file.
+- **Works directly inside `httpdocs/` or `public_html/`:** No `php.ini` configuration is **required**; when `betaguard.lic` is placed in the project root (`httpdocs/` or `public_html/`), the loader automatically searches up to **4 parent directories** above the executing PHP file (keeping it outside `public/` on Laravel/Symfony layouts).
+- **Optional extra hardening:** For stricter isolation, place `betaguard.lic` outside the web root (for example `/etc/betaguard/betaguard.lic`) and set `betaguard.license_path` in `php.ini` (`PHP_INI_SYSTEM`, non-overridable at runtime). If placed inside a classic `public_html/` root, block direct downloads via `.htaccess` or Nginx. The file is Ed25519-signed and locked to domain, IP, MAC, expiry, and optional `key_share`.
+
+> **Full Step-by-Step Guide:** See [DOMAIN-LICENSING.md](./DOMAIN-LICENSING.md) (English) or [DOMAIN-LICENSING-TR.md](./DOMAIN-LICENSING-TR.md) (Türkçe).
 
 ---
 

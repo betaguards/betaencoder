@@ -44,6 +44,7 @@
     "toggleTheme": "Toggle Dark / Light Theme",
     "toggleLang": "Switch Language (TR / EN)",
     "appLicense": "License & Activation...",
+    "userGuide": "User Guide...",
     "checkUpdates": "Check for Updates...",
     "shortcuts": "Keyboard Shortcuts",
     "about": "About BetaGuard"
@@ -59,6 +60,8 @@
     "modeStub": "Stub + BGF1 v2",
     "modeRaw": "Raw BGF1 v2",
     "modeOpcode": "0x20 Opcode",
+    "modePurePhp": "Pure-PHP (No Loader)",
+    "modeNode": "Node.js (BGF1 v2 .node)",
     "modeVm": "0x30 Opcode + VM",
     "explorer": "Explorer",
     "inspector": "Inspector",
@@ -164,6 +167,7 @@
     "licenseId": "License ID",
     "domains": "Allowed Domains",
     "ips": "Allowed IP Addresses",
+    "macs": "Allowed MAC Addresses",
     "expiresAt": "Expiration Date",
     "machineId": "Server Machine ID",
     "features": "Features",
@@ -254,12 +258,13 @@
     "drawer": "Toggle Output Drawer",
     "theme": "Switch Dark / Light Theme",
     "lang": "Switch Language (TR / EN)",
+    "guide": "User Guide",
     "cancel": "Close Menu / Cancel Job"
   },
   "about": {
     "title": "About BetaGuard Encoder",
     "desc": "Internal desktop code protection tool based on 7-layer Level B Opcode and Custom Rust VM for PHP 8.1–8.6+.",
-    "version": "Version: v1.0.03",
+    "version": "Version: v1.0.04",
     "arch": "Stack: Rust Core + Thin C11 Zend Bridge + Tauri v2",
     "dist": "Distribution: .exe is internal only · Only .so is deployed"
   },
@@ -307,5 +312,12 @@
     "collapseFolder": "Collapse Folder",
     "toggleVm": "Toggle Custom VM",
     "copyPath": "Copy Path"
+  },
+  "guide": {
+    "title": "BetaGuard User Guide",
+    "searchPlaceholder": "Search guide...",
+    "noResults": "No matching guide sections found.",
+    "copy": "Copy",
+    "copied": "Copied"
   }
 }

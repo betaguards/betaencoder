@@ -44,6 +44,7 @@
     "toggleTheme": "Gece / Gündüz Değiştir",
     "toggleLang": "Dil Değiştir (TR / EN)",
     "appLicense": "Lisans ve Aktivasyon...",
+    "userGuide": "Kullanım Kılavuzu...",
     "checkUpdates": "Güncellemeleri Denetle...",
     "shortcuts": "Klavye Kısayolları",
     "about": "BetaGuard Hakkında"
@@ -59,6 +60,8 @@
     "modeStub": "Stub + BGF1 v2",
     "modeRaw": "Saf BGF1 v2",
     "modeOpcode": "0x20 Opcode",
+    "modePurePhp": "Saf PHP (Loader'sız)",
+    "modeNode": "Node.js (BGF1 v2 .node)",
     "modeVm": "0x30 Opcode + VM",
     "explorer": "Gezgin",
     "inspector": "Denetçi",
@@ -164,6 +167,7 @@
     "licenseId": "Lisans Kimliği",
     "domains": "İzinli Alan Adları",
     "ips": "İzinli IP Adresleri",
+    "macs": "İzinli MAC Adresleri",
     "expiresAt": "Son Kullanma Tarihi",
     "machineId": "Sunucu Machine ID",
     "features": "Özellikler (features)",
@@ -254,12 +258,13 @@
     "drawer": "Günlük Çekmecesini Aç / Kapat",
     "theme": "Gece / Gündüz Temayı Değiştir",
     "lang": "Dili Değiştir (TR / EN)",
+    "guide": "Kullanım Kılavuzu",
     "cancel": "Menüyü Kapat / İşi İptal Et"
   },
   "about": {
     "title": "BetaGuard Encoder Hakkında",
     "desc": "PHP 8.1–8.6+ projeleri için 7 katmanlı Seviye B Opcode ve Özel Rust VM tabanlı dahili kod koruma aracı.",
-    "version": "Sürüm: v1.0.03",
+    "version": "Sürüm: v1.0.04",
     "arch": "Mimari: Rust Çekirdek + İnce C11 Zend Köprüsü + Tauri v2",
     "dist": "Dağıtım: .exe yalnızca dahilidir · Canlıda yalnızca .so kullanılır"
   },
@@ -307,5 +312,12 @@
     "collapseFolder": "Klasörü Daralt",
     "toggleVm": "Özel VM Aç / Kapat",
     "copyPath": "Yolu Kopyala"
+  },
+  "guide": {
+    "title": "BetaGuard Kullanım Kılavuzu",
+    "searchPlaceholder": "Kılavuzda ara...",
+    "noResults": "Aramanızla eşleşen bölüm bulunamadı.",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı"
   }
 }

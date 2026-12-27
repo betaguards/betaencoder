@@ -1,0 +1,64 @@
+name: 'BetaGuard PHP Encoder'
+description: 'Protect PHP 8.1-8.6 applications with BetaGuard CLI (BGF1 v2 or Pure-PHP mode) in GitHub Actions.'
+branding:
+  icon: 'shield'
+  color: 'blue'
+
+inputs:
+  src:
+    description: 'Source PHP project directory'
+    required: true
+    default: '.'
+  out:
+    description: 'Encoded output directory'
+    required: true
+    default: './dist'
+  mode:
+    description: 'Protection mode: 0x10, 0x20, 0x30, or pure-php'
+    required: false
+    default: '0x20'
+  preset:
+    description: 'Optional framework exclude preset (laravel, symfony, wordpress, codeigniter4, yii, magento2, prestashop, drupal)'
+    required: false
+    default: ''
+  version:
+    description: 'BetaGuard CLI release tag'
+    required: false
+    default: 'v1.0.04'
+  license-key:
+    description: 'Optional BetaGuard PRD-492938 license key (use GitHub Secrets)'
+    required: false
+    default: ''
+
+runs:
+  using: 'composite'
+  steps:
+    - name: Download BetaGuard Linux CLI
+      shell: bash
+      run: |
+        ARCH="$(uname -m)"
+        if [[ "$ARCH" == "aarch64" || "$ARCH" == "arm64" ]]; then
+          ASSET="betaguard-encoder-cli-${{ inputs.version }}-linux-aarch64"
+        else
+          ASSET="betaguard-encoder-cli-${{ inputs.version }}-linux-x86_64"
+        fi
+        curl -fsSL -o /usr/local/bin/betaguard-encoder-cli \
+          "https://github.com/betaguards/betaencoder/releases/download/${{ inputs.version }}/${ASSET}"
+        chmod +x /usr/local/bin/betaguard-encoder-cli
+        /usr/local/bin/betaguard-encoder-cli --version
+
+    - name: Activate license (optional)
+      if: ${{ inputs.license-key != '' }}
+      shell: bash
+      run: |
+        /usr/local/bin/betaguard-encoder-cli activate-license "${{ inputs.license-key }}"
+
+    - name: Encode PHP project
+      shell: bash
+      run: |
+        ARGS=(encode --src "${{ inputs.src }}" --out "${{ inputs.out }}" --mode "${{ inputs.mode }}")
+        if [[ -n "${{ inputs.preset }}" ]]; then
+          ARGS+=(--preset "${{ inputs.preset }}")
+        fi
+        /usr/local/bin/betaguard-encoder-cli "${ARGS[@]}"
+

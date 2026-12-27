@@ -1,0 +1,31 @@
+name: BetaGuard Encode & Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+jobs:
+  encode:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Protect PHP source with BetaGuard
+        uses: betaguards/betaencoder/ci@main
+        with:
+          src: './src'
+          out: './dist-encoded'
+          mode: '0x20'
+          preset: 'laravel'
+          version: 'v1.0.04'
+          license-key: ${{ secrets.BETAGUARD_LICENSE_KEY }}
+
+      - name: Upload encoded artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: php-encoded-release
+          path: ./dist-encoded
+
