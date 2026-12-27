@@ -114,7 +114,7 @@ irm https://raw.githubusercontent.com/betaguards/betaloader/main/install.ps1 | i
 
 ## Support & Purchasing
 
-- **Buy a License:** **[https://betasoft.com.tr](https://betasoft.com.tr)**
+- **Buy a License:** **[https://www.betasoft.com.tr](https://www.betasoft.com.tr)**
 - **PHP Loaders & Installers:** **[https://github.com/betaguards/betaloader](https://github.com/betaguards/betaloader)**
 
 ## License
