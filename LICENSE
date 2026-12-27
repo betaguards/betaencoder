@@ -1,0 +1,27 @@
+BetaGuard Encoder Binary Evaluation & Usage License
+Copyright (c) 2026 BetaSoft Yazılım (https://betasoft.com.tr)
+
+Permission is hereby granted to download and run the unmodified BetaGuard Encoder
+desktop application (BetaGuardEncoder.exe), CLI tool (betaguard-encoder-cli.exe),
+language packs, configuration files, and bundled runtime DLLs provided in this
+repository for evaluation and licensed PHP code protection purposes.
+
+Product Code: PRD-492938
+Commercial Licenses & Support: https://betasoft.com.tr
+Official PHP Loader Repository: https://github.com/betaguards/betaloader
+
+Restrictions:
+1. You may not reverse engineer, decompile, disassemble, patch, or modify the
+   BetaGuard Encoder binaries or bundled loader DLLs except as permitted by
+   applicable law.
+2. You may not bypass licensing, trial, or integrity verification mechanisms.
+3. This license covers only the packaged binary distribution in this repository
+   and does not grant rights to the BetaGuard Encoder source code.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,0 +1,36 @@
+{
+  "product": "BetaGuard Encoder",
+  "version": "v1.0.01",
+  "semver": "1.0.1",
+  "dirs": {
+    "lang": "lang",
+    "output": "output",
+    "encoder": "encoder",
+    "system": "system"
+  },
+  "cli": "encoder/betaguard-encoder-cli.exe",
+  "supported_php": [
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5",
+    "8.6"
+  ],
+  "sapis": [
+    "fpm-fcgi",
+    "litespeed",
+    "cli"
+  ],
+  "framework_presets": [
+    "laravel",
+    "symfony",
+    "wordpress",
+    "codeigniter",
+    "yii",
+    "magento",
+    "prestashop",
+    "drupal"
+  ],
+  "embedded_ui": true
+}

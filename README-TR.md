@@ -1,0 +1,104 @@
+# BetaGuard Encoder
+
+> **Diller:** [English (README.md)](./README.md) | **Türkçe**
+
+**BetaGuard Encoder** (`v1.0.01`), PHP `8.1–8.6` uygulamalarını çok katmanlı BGF1 v2 kapsayıcısı, framework uyumlu karartma (obfuscation) ve isteğe bağlı lisans korumasıyla şifrelemek için paketlenmiş Windows masaüstü (Tauri v2) ve CLI şifreleyicisidir.
+
+---
+
+## 7 Günlük Ücretsiz Deneme ve Lisanslama
+
+- **Ürün Kodu:** `PRD-492938`
+- **Ücretsiz Deneme:** Herkesin test edebilmesi için ilk kullanımda hem masaüstü arayüzü (`BetaGuardEncoder.exe`) hem de CLI (`encoder/betaguard-encoder-cli.exe`) üzerinde **7 günlük ücretsiz deneme (Trial)** yapısı planlanmaktadır.
+- **Tam Lisans Satın Al:** **[https://betasoft.com.tr](https://betasoft.com.tr)**
+
+---
+
+## Öne Çıkan Özellikler
+
+- **Masaüstü Arayüz ve CLI:** Yerel Windows Tauri v2 masaüstü uygulaması (`BetaGuardEncoder.exe`, gece/gündüz temalı gömülü arayüz) ve bağımsız komut satırı aracı (`encoder/betaguard-encoder-cli.exe`).
+- **PHP `8.1–8.6` Uyumluluğu:** Öznitelikler (`#[...]`), `readonly` özellikler, `enum`, tipli sınıf sabitleri ve PHP 8.4 property hook yapılarıyla uyumludur.
+- **8 Hazır Framework Profili:** `Laravel`, `Symfony`, `WordPress`, `CodeIgniter 4`, `Yii`, `Magento 2`, `PrestaShop` ve `Drupal`.
+- **Hiyerarşik Proje Ağacı:** Canlı hariç tutma filtrelemeli iç içe klasör ağacı ve sağ tık menüsü (*Hariç Tutulanlara Ekle / Kaldır*, genişlet/daralt, özel VM, yolu kopyala).
+- **Otomatik Düz Dosya Kopyalama:** Hariç tutulan ve PHP dışı dosyalar hedef çıktı klasörüne otomatik olarak kopyalanır; çıktı doğrudan yayına hazırdır.
+- **Güvenlik Seçenekleri:** `Stub + BGF1 v2` veya saf `BGF1 v2`, zlib sıkıştırma, debugger/hook engelleme, isteğe bağlı `.lic` lisans zorunluluğu ve DPAPI korumalı yerel anahtar kasası.
+
+---
+
+## Paket Klasör Yapısı
+
+```text
+betaencoder/
+├── README.md                          # İngilizce dokümantasyon
+├── README-TR.md                       # Türkçe dokümantasyon (bu dosya)
+├── BetaGuardEncoder.exe               # Masaüstü şifreleyici (src-tauri + UI içine gömülü)
+├── lang/                              # Harici dil paketleri (gömülü sözlük üzerine birleşir)
+│   ├── tr.json
+│   └── en.json
+├── output/                            # Varsayılan boş çıkış klasörü
+├── encoder/                           # Komut satırı şifreleyici (CLI)
+│   └── betaguard-encoder-cli.exe
+└── system/                            # Çalışma zamanı ve Windows PHP Loader DLL'leri + yapılandırma
+    ├── config.json
+    ├── WebView2Loader.dll
+    ├── vcruntime140.dll
+    ├── vcruntime140_1.dll
+    ├── php_betaguard_win_8.1.dll
+    ├── php_betaguard_win_8.2.dll
+    ├── php_betaguard_win_8.3.dll
+    ├── php_betaguard_win_8.3_ts.dll
+    ├── php_betaguard_win_8.4.dll
+    ├── php_betaguard_win_8.5.dll
+    └── php_betaguard_win_8.6.dll
+```
+
+> **Not:** Windows ortamında **Microsoft Visual C++ 2015–2022 Redistributable (x64)** ve **Microsoft Edge WebView2 Runtime** kurulu olmalıdır.
+
+---
+
+## CLI Hızlı Başlangıç
+
+```powershell
+# CLI sürümünü görüntüle
+.\encoder\betaguard-encoder-cli.exe --version
+
+# Framework preset ile PHP projesini şifrele
+.\encoder\betaguard-encoder-cli.exe encode --src "C:\proje\kaynak" --out "C:\proje\encoded" --preset laravel --obfuscate
+```
+
+---
+
+## BetaGuard PHP Loader (Hedef Sunucu Gereksinimi)
+
+Şifrelenmiş PHP dosyalarının hedef sunucuda çalışabilmesi için **BetaGuard PHP Loader** kurulu olmalıdır (ionCube Loader mantığıyla çalışır). Yükleyici PHP **`8.1–8.6`**, **PHP-FPM**, **LiteSpeed / OpenLiteSpeed LSPHP**, **Apache FastCGI**, **Windows NTS** (ve `8.3 TS`) ile başlıca hosting panellerini (Plesk, cPanel/EA4, CloudLinux, DirectAdmin, aaPanel, CyberPanel, FastPanel, CWP, HestiaCP, ISPConfig) destekler.
+
+- **Resmi Loader Deposu:** **[https://github.com/betaguards/betaloader](https://github.com/betaguards/betaloader)**
+- **Sürümler ve Checksumlar:** **[https://github.com/betaguards/betaloader/releases/tag/v1.0.01](https://github.com/betaguards/betaloader/releases/tag/v1.0.01)**
+
+### Tek Satır Loader Kurulumu (Linux)
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/betaguards/betaloader/main/install.sh | sudo bash
+```
+
+Yalnız belirli bir PHP sürümü için (ör. Plesk `lsphp 8.4`):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/betaguards/betaloader/main/install.sh | sudo bash -s -- --php 8.4
+```
+
+### Tek Satır Loader Kurulumu (Windows PowerShell)
+
+```powershell
+irm https://raw.githubusercontent.com/betaguards/betaloader/main/install.ps1 | iex
+```
+
+*(Yerel testler için uyumlu Windows loader DLL dosyaları ayrıca `system/` klasöründe yer almaktadır.)*
+
+---
+
+## Destek ve Satın Alma
+
+- **Lisans Satın Al:** **[https://betasoft.com.tr](https://betasoft.com.tr)**
+- **PHP Loader ve Kurulum Betikleri:** **[https://github.com/betaguards/betaloader](https://github.com/betaguards/betaloader)**
+
