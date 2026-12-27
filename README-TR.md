@@ -2,9 +2,13 @@
 
 [![Sürüm](https://img.shields.io/github/v/release/betaguards/betaencoder?label=S%C3%BCr%C3%BCm&style=flat-square&color=2563eb)](https://github.com/betaguards/betaencoder/releases) [![İndirme](https://img.shields.io/github/downloads/betaguards/betaencoder/total?label=%C4%B0ndirme&style=flat-square&color=16a34a)](https://github.com/betaguards/betaencoder/releases) [![PHP](https://img.shields.io/badge/PHP-8.1--8.6-777bb4?style=flat-square&logo=php&logoColor=white)](https://github.com/betaguards/betaloader) [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078d4?style=flat-square&logo=windows&logoColor=white)](https://github.com/betaguards/betaencoder/releases) [![Yıldız](https://img.shields.io/github/stars/betaguards/betaencoder?label=Y%C4%B1ld%C4%B1z&style=flat-square&color=f59e0b)](https://github.com/betaguards/betaencoder/stargazers) [![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-yellow.svg?style=flat-square)](./LICENSE)
 
+[![Sürüm](https://img.shields.io/github/v/release/betaguards/betaencoder?label=S%C3%BCr%C3%BCm&style=flat-square&color=2563eb)](https://github.com/betaguards/betaencoder/releases) [![İndirme](https://img.shields.io/github/downloads/betaguards/betaencoder/total?label=%C4%B0ndirme&style=flat-square&color=16a34a)](https://github.com/betaguards/betaencoder/releases) [![PHP](https://img.shields.io/badge/PHP-8.1--8.6-777bb4?style=flat-square&logo=php&logoColor=white)](https://github.com/betaguards/betaloader) [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078d4?style=flat-square&logo=windows&logoColor=white)](https://github.com/betaguards/betaencoder/releases) [![Yıldız](https://img.shields.io/github/stars/betaguards/betaencoder?label=Y%C4%B1ld%C4%B1z&style=flat-square&color=f59e0b)](https://github.com/betaguards/betaencoder/stargazers) [![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-yellow.svg?style=flat-square)](./LICENSE)
+
 > **Diller:** [English (README.md)](./README.md) | **Türkçe**
 
-**BetaGuard Encoder** (`v1.0.01`), PHP `8.1–8.6` uygulamalarını çok katmanlı BGF1 v2 kapsayıcısı, framework uyumlu karartma (obfuscation) ve isteğe bağlı lisans korumasıyla şifrelemek için paketlenmiş Windows masaüstü (Tauri v2) ve CLI şifreleyicisidir.
+**Doğrudan İndir (GitHub İndirme Sayacına İşler):** [BetaGuard Encoder v1.0.02 İndir (Windows ZIP)](https://github.com/betaguards/betaencoder/releases/download/v1.0.02/betaguard-encoder-v1.0.02-windows.zip) · [Tüm Sürümler](https://github.com/betaguards/betaencoder/releases)
+
+**BetaGuard Encoder** (`v1.0.02`), PHP `8.1–8.6` uygulamalarını çok katmanlı BGF1 v2 kapsayıcısı, framework uyumlu karartma (obfuscation) ve isteğe bağlı lisans korumasıyla şifrelemek için paketlenmiş Windows masaüstü (Tauri v2) ve CLI şifreleyicisidir.
 
 ---
 
@@ -92,7 +96,7 @@ betaencoder/
 Şifrelenmiş PHP dosyalarının hedef sunucuda çalışabilmesi için **BetaGuard PHP Loader** kurulu olmalıdır (ionCube Loader mantığıyla çalışır). Yükleyici PHP **`8.1–8.6`**, **PHP-FPM**, **LiteSpeed / OpenLiteSpeed LSPHP**, **Apache FastCGI**, **Windows NTS** (ve `8.3 TS`) ile başlıca hosting panellerini (**zPanel** ([zepanel.com](https://zepanel.com)), Plesk, cPanel/EA4, CloudLinux, DirectAdmin, aaPanel, CyberPanel, FastPanel, CWP, HestiaCP, ISPConfig) destekler.
 
 - **Resmi Loader Deposu:** **[https://github.com/betaguards/betaloader](https://github.com/betaguards/betaloader)**
-- **Sürümler ve Checksumlar:** **[https://github.com/betaguards/betaloader/releases/tag/v1.0.01](https://github.com/betaguards/betaloader/releases/tag/v1.0.01)**
+- **Sürümler ve Checksumlar:** **[https://github.com/betaguards/betaloader/releases/tag/v1.0.02](https://github.com/betaguards/betaloader/releases/tag/v1.0.02)**
 
 ### Tek Satır Loader Kurulumu (Linux)
 

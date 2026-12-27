@@ -2,9 +2,13 @@
 
 [![Release](https://img.shields.io/github/v/release/betaguards/betaencoder?style=flat-square&color=2563eb)](https://github.com/betaguards/betaencoder/releases) [![Downloads](https://img.shields.io/github/downloads/betaguards/betaencoder/total?style=flat-square&color=16a34a)](https://github.com/betaguards/betaencoder/releases) [![PHP](https://img.shields.io/badge/PHP-8.1--8.6-777bb4?style=flat-square&logo=php&logoColor=white)](https://github.com/betaguards/betaloader) [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078d4?style=flat-square&logo=windows&logoColor=white)](https://github.com/betaguards/betaencoder/releases) [![Stars](https://img.shields.io/github/stars/betaguards/betaencoder?style=flat-square&color=f59e0b)](https://github.com/betaguards/betaencoder/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](./LICENSE)
 
+[![Release](https://img.shields.io/github/v/release/betaguards/betaencoder?style=flat-square&color=2563eb)](https://github.com/betaguards/betaencoder/releases) [![Downloads](https://img.shields.io/github/downloads/betaguards/betaencoder/total?style=flat-square&color=16a34a)](https://github.com/betaguards/betaencoder/releases) [![PHP](https://img.shields.io/badge/PHP-8.1--8.6-777bb4?style=flat-square&logo=php&logoColor=white)](https://github.com/betaguards/betaloader) [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078d4?style=flat-square&logo=windows&logoColor=white)](https://github.com/betaguards/betaencoder/releases) [![Stars](https://img.shields.io/github/stars/betaguards/betaencoder?style=flat-square&color=f59e0b)](https://github.com/betaguards/betaencoder/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](./LICENSE)
+
 > **Languages:** **English** | [Türkçe (README-TR.md)](./README-TR.md)
 
-**BetaGuard Encoder** (`v1.0.01`) is a packaged Windows desktop (Tauri v2) and CLI encoder designed to protect PHP `8.1–8.6` applications with multi-layer BGF1 v2 containers, framework-safe obfuscation, and optional licensing enforcement.
+**Direct Download (counts in GitHub Downloads):** [Download BetaGuard Encoder v1.0.02 (Windows ZIP)](https://github.com/betaguards/betaencoder/releases/download/v1.0.02/betaguard-encoder-v1.0.02-windows.zip) · [All Releases](https://github.com/betaguards/betaencoder/releases)
+
+**BetaGuard Encoder** (`v1.0.02`) is a packaged Windows desktop (Tauri v2) and CLI encoder designed to protect PHP `8.1–8.6` applications with multi-layer BGF1 v2 containers, framework-safe obfuscation, and optional licensing enforcement.
 
 ---
 
@@ -92,7 +96,7 @@ betaencoder/
 Encoded PHP applications require **BetaGuard PHP Loader** to run on the target web server (just like ionCube Loader). The loader supports PHP **`8.1–8.6`**, **PHP-FPM**, **LiteSpeed / OpenLiteSpeed LSPHP**, **Apache FastCGI**, **Windows NTS** (plus `8.3 TS`), and major hosting panels (**zPanel** ([zepanel.com](https://zepanel.com)), Plesk, cPanel/EA4, CloudLinux, DirectAdmin, aaPanel, CyberPanel, FastPanel, CWP, HestiaCP, ISPConfig).
 
 - **Official Loader Repository:** **[https://github.com/betaguards/betaloader](https://github.com/betaguards/betaloader)**
-- **Releases & Checksums:** **[https://github.com/betaguards/betaloader/releases/tag/v1.0.01](https://github.com/betaguards/betaloader/releases/tag/v1.0.01)**
+- **Releases & Checksums:** **[https://github.com/betaguards/betaloader/releases/tag/v1.0.02](https://github.com/betaguards/betaloader/releases/tag/v1.0.02)**
 
 ### One-Line Loader Install (Linux)
 
