@@ -43,6 +43,8 @@
     "toggleDrawer": "Output Log Drawer",
     "toggleTheme": "Toggle Dark / Light Theme",
     "toggleLang": "Switch Language (TR / EN)",
+    "appLicense": "License & Activation...",
+    "checkUpdates": "Check for Updates...",
     "shortcuts": "Keyboard Shortcuts",
     "about": "About BetaGuard"
   },
@@ -259,6 +261,37 @@
     "version": "Version: v1.0.01",
     "arch": "Stack: Rust Core + Thin C11 Zend Bridge + Tauri v2",
     "dist": "Distribution: .exe is internal only · Only .so is deployed"
+  },
+  "appLicense": {
+    "title": "License & Activation (PRD-492938)",
+    "productLabel": "Product Code: PRD-492938",
+    "statusTrial": "7-Day Free Trial",
+    "statusLicensed": "License Active",
+    "statusExpired": "Trial Expired",
+    "hwidLabel": "Machine ID (HWID)",
+    "copyHwid": "Copy",
+    "copiedHwid": "HWID copied to clipboard.",
+    "keyLabel": "License Key",
+    "keyPlaceholder": "XXXX-XXXX-XXXX-XXXX",
+    "activateBtn": "Activate / Verify",
+    "buyBtn": "Buy License (betasoft.com.tr)",
+    "checking": "Checking license status...",
+    "previewNote": "Showing 7-day trial preview in browser mode."
+  },
+  "updater": {
+    "title": "Check for Updates (GitHub)",
+    "currentLabel": "Current Version",
+    "latestLabel": "Latest GitHub Release",
+    "statusLabel": "Status",
+    "statusIdle": "Not checked yet.",
+    "statusChecking": "Checking GitHub releases...",
+    "statusUpToDate": "You are up to date.",
+    "statusAvailable": "New version available!",
+    "statusInstalling": "Downloading and applying update...",
+    "statusError": "Update check failed.",
+    "checkBtn": "Check Again",
+    "installBtn": "Download & Update",
+    "releasesBtn": "GitHub Releases"
   },
   "ctx": {
     "addExcludeFolder": "Add to Excludes",

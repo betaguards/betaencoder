@@ -1,5 +1,7 @@
 # BetaGuard Encoder
 
+[![Sürüm](https://img.shields.io/github/v/release/betaguards/betaencoder?label=S%C3%BCr%C3%BCm&style=flat-square&color=2563eb)](https://github.com/betaguards/betaencoder/releases) [![İndirme](https://img.shields.io/github/downloads/betaguards/betaencoder/total?label=%C4%B0ndirme&style=flat-square&color=16a34a)](https://github.com/betaguards/betaencoder/releases) [![PHP](https://img.shields.io/badge/PHP-8.1--8.6-777bb4?style=flat-square&logo=php&logoColor=white)](https://github.com/betaguards/betaloader) [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078d4?style=flat-square&logo=windows&logoColor=white)](https://github.com/betaguards/betaencoder/releases) [![Yıldız](https://img.shields.io/github/stars/betaguards/betaencoder?label=Y%C4%B1ld%C4%B1z&style=flat-square&color=f59e0b)](https://github.com/betaguards/betaencoder/stargazers) [![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-yellow.svg?style=flat-square)](./LICENSE)
+
 > **Diller:** [English (README.md)](./README.md) | **Türkçe**
 
 **BetaGuard Encoder** (`v1.0.01`), PHP `8.1–8.6` uygulamalarını çok katmanlı BGF1 v2 kapsayıcısı, framework uyumlu karartma (obfuscation) ve isteğe bağlı lisans korumasıyla şifrelemek için paketlenmiş Windows masaüstü (Tauri v2) ve CLI şifreleyicisidir.
@@ -31,6 +33,8 @@
 - **Masaüstü Arayüz ve CLI:** Yerel Windows Tauri v2 masaüstü uygulaması (`BetaGuardEncoder.exe`, gece/gündüz temalı gömülü arayüz) ve bağımsız komut satırı aracı (`encoder/betaguard-encoder-cli.exe`).
 - **PHP `8.1–8.6` Uyumluluğu:** Öznitelikler (`#[...]`), `readonly` özellikler, `enum`, tipli sınıf sabitleri ve PHP 8.4 property hook yapılarıyla uyumludur.
 - **8 Hazır Framework Profili:** `Laravel`, `Symfony`, `WordPress`, `CodeIgniter 4`, `Yii`, `Magento 2`, `PrestaShop` ve `Drupal`.
+- **7 Günlük Ücretsiz Deneme ve Dahili Lisanslama:** **Yardım → Lisans ve Aktivasyon (`PRD-492938`)** ekranından DPAPI korumalı 7 günlük deneme durumunuzu, Makine Kimliğinizi (HWID) ve aktivasyon formunu görüntüleyebilirsiniz; tam lisans için **[https://betasoft.com.tr](https://betasoft.com.tr)**.
+- **Dahili GitHub Otomatik Güncelleyici:** **Yardım → Güncellemeleri Denetle** ekranından [`betaguards/betaencoder`](https://github.com/betaguards/betaencoder/releases) sürümlerini kontrol edip SHA-256 doğrulamasıyla `output/` klasörünü koruyarak güncelleyebilirsiniz.
 - **Hiyerarşik Proje Ağacı:** Canlı hariç tutma filtrelemeli iç içe klasör ağacı ve sağ tık menüsü (*Hariç Tutulanlara Ekle / Kaldır*, genişlet/daralt, özel VM, yolu kopyala).
 - **Otomatik Düz Dosya Kopyalama:** Hariç tutulan ve PHP dışı dosyalar hedef çıktı klasörüne otomatik olarak kopyalanır; çıktı doğrudan yayına hazırdır.
 - **Güvenlik Seçenekleri:** `Stub + BGF1 v2` veya saf `BGF1 v2`, zlib sıkıştırma, debugger/hook engelleme, isteğe bağlı `.lic` lisans zorunluluğu ve DPAPI korumalı yerel anahtar kasası.

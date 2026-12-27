@@ -1,5 +1,7 @@
 # BetaGuard Encoder
 
+[![Release](https://img.shields.io/github/v/release/betaguards/betaencoder?style=flat-square&color=2563eb)](https://github.com/betaguards/betaencoder/releases) [![Downloads](https://img.shields.io/github/downloads/betaguards/betaencoder/total?style=flat-square&color=16a34a)](https://github.com/betaguards/betaencoder/releases) [![PHP](https://img.shields.io/badge/PHP-8.1--8.6-777bb4?style=flat-square&logo=php&logoColor=white)](https://github.com/betaguards/betaloader) [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078d4?style=flat-square&logo=windows&logoColor=white)](https://github.com/betaguards/betaencoder/releases) [![Stars](https://img.shields.io/github/stars/betaguards/betaencoder?style=flat-square&color=f59e0b)](https://github.com/betaguards/betaencoder/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](./LICENSE)
+
 > **Languages:** **English** | [Türkçe (README-TR.md)](./README-TR.md)
 
 **BetaGuard Encoder** (`v1.0.01`) is a packaged Windows desktop (Tauri v2) and CLI encoder designed to protect PHP `8.1–8.6` applications with multi-layer BGF1 v2 containers, framework-safe obfuscation, and optional licensing enforcement.
@@ -31,6 +33,8 @@
 - **Desktop GUI & CLI:** Native Windows Tauri v2 desktop interface (`BetaGuardEncoder.exe`, embedded UI with light/dark theme) plus a standalone command-line encoder (`encoder/betaguard-encoder-cli.exe`).
 - **PHP `8.1–8.6` Compatibility:** Protects modern PHP syntax including attributes, readonly properties, enums, typed class constants, and PHP 8.4 property hooks.
 - **Framework Presets (8 Built-in):** `Laravel`, `Symfony`, `WordPress`, `CodeIgniter 4`, `Yii`, `Magento 2`, `PrestaShop`, and `Drupal`.
+- **7-Day Free Trial & Built-in Licensing:** Open **Help → License & Activation (`PRD-492938`)** to view your DPAPI-protected 7-day trial status, Machine ID (HWID), and activation form; purchase a full license at **[https://betasoft.com.tr](https://betasoft.com.tr)**.
+- **Built-in GitHub Auto-Updater:** Open **Help → Check for Updates** to check [`betaguards/betaencoder`](https://github.com/betaguards/betaencoder/releases), verify SHA-256 checksums, and update cleanly while preserving `output/`.
 - **Hierarchical Project Tree:** Nested folder explorer with live exclusion filtering and right-click context menu (*Add to / Remove from Excludes*, expand/collapse, VM toggle, copy path).
 - **Automatic Plain File Copy:** Excluded and non-PHP files are copied automatically to the target output directory so encoded projects stay deploy-ready.
 - **Container & Security Options:** `Stub + BGF1 v2` or pure `BGF1 v2`, zlib compression, anti-debugger/hook guards, optional `.lic` license enforcement, and DPAPI-protected local key vault.
@@ -114,7 +118,7 @@ irm https://raw.githubusercontent.com/betaguards/betaloader/main/install.ps1 | i
 
 ## Support & Purchasing
 
-- **Buy a License:** **[https://www.betasoft.com.tr](https://www.betasoft.com.tr)**
+- **Buy a License:** **[https://betasoft.com.tr](https://betasoft.com.tr)**
 - **PHP Loaders & Installers:** **[https://github.com/betaguards/betaloader](https://github.com/betaguards/betaloader)**
 
 ## License

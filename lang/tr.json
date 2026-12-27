@@ -43,6 +43,8 @@
     "toggleDrawer": "Çıktı Günlüğü Çekmecesi",
     "toggleTheme": "Gece / Gündüz Değiştir",
     "toggleLang": "Dil Değiştir (TR / EN)",
+    "appLicense": "Lisans ve Aktivasyon...",
+    "checkUpdates": "Güncellemeleri Denetle...",
     "shortcuts": "Klavye Kısayolları",
     "about": "BetaGuard Hakkında"
   },
@@ -259,6 +261,37 @@
     "version": "Sürüm: v1.0.01",
     "arch": "Mimari: Rust Çekirdek + İnce C11 Zend Köprüsü + Tauri v2",
     "dist": "Dağıtım: .exe yalnızca dahilidir · Canlıda yalnızca .so kullanılır"
+  },
+  "appLicense": {
+    "title": "Lisans ve Aktivasyon (PRD-492938)",
+    "productLabel": "Ürün Kodu: PRD-492938",
+    "statusTrial": "7 Günlük Deneme Sürümü",
+    "statusLicensed": "Lisans Etkin",
+    "statusExpired": "Deneme Süresi Doldu",
+    "hwidLabel": "Makine Kimliği (HWID)",
+    "copyHwid": "Kopyala",
+    "copiedHwid": "HWID panoya kopyalandı.",
+    "keyLabel": "Lisans Anahtarı",
+    "keyPlaceholder": "XXXX-XXXX-XXXX-XXXX",
+    "activateBtn": "Aktifleştir / Doğrula",
+    "buyBtn": "Lisans Satın Al (betasoft.com.tr)",
+    "checking": "Lisans durumu kontrol ediliyor...",
+    "previewNote": "Tarayıcı önizleme modunda 7 günlük deneme görünümü gösteriliyor."
+  },
+  "updater": {
+    "title": "Güncellemeleri Denetle (GitHub)",
+    "currentLabel": "Mevcut Sürüm",
+    "latestLabel": "GitHub Son Sürüm",
+    "statusLabel": "Durum",
+    "statusIdle": "Henüz kontrol edilmedi.",
+    "statusChecking": "GitHub sürümleri kontrol ediliyor...",
+    "statusUpToDate": "Uygulama güncel.",
+    "statusAvailable": "Yeni sürüm bulundu!",
+    "statusInstalling": "Güncelleme indiriliyor ve uygulanıyor...",
+    "statusError": "Güncelleme kontrolü başarısız.",
+    "checkBtn": "Yeniden Kontrol Et",
+    "installBtn": "İndir ve Güncelle",
+    "releasesBtn": "GitHub Releases"
   },
   "ctx": {
     "addExcludeFolder": "Hariç Tutulanlara Ekle",
